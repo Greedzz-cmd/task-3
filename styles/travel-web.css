@@ -34,6 +34,15 @@ img {
   cursor: pointer;
 }
 
+.section-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #131318;
+}
+.section-descript {
+  font-size: 1rem;
+  color: rgba(19, 19, 24, 0.7);
+}
 
 /* navbar related styles */
 .navbar {
@@ -105,15 +114,37 @@ img {
 .search-section {
   background-color: rgba(255, 255, 255, 0.3);
   padding: 16px;
-  border-radius: 8px;
+  border-radius: 15px;
   gap: 24px;
 }
 
-.search-section select, input {
+.search-section select, .search-section input {
   background-color: #FFFFFF;
   color: rgba(19, 19, 24, 0.5);
   border: none;
   border-radius: 8px;
   font-size: 1rem;
-  padding: 16px;
+  padding: 16px; 
+}
+
+/* tour related styles */
+.tour {
+  justify-content: space-between;
+  padding: 100px 0;
+
+}
+.tour-descript {
+  flex-direction: column;
+  gap: 24px;
+  padding-right: 50px;
+}
+
+.tour-points li {
+  color: #424247;
+  margin-bottom: 16px;
+  margin-left: 20px;
+}
+
+.tour-summary {
+  color: #424247;
 }

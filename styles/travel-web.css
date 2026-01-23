@@ -22,16 +22,29 @@ img {
   max-width: 1250px;
   margin: auto;
 }
+
+.btn {
+  background-color: #FF5400;
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 14px 35px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
 /* navbar related styles */
 .navbar {
   justify-content: space-between;
   align-items: center;
-  padding: 10px auto;
+  padding: 10px 3px;
 }
 
-.brand-logo {
+.logo-brand {
   align-items: center;
-  gap: 16px;
+  gap: 5px;
 }
 
 .brand {
@@ -56,4 +69,51 @@ img {
 
 .nav-link:hover {
   color: #FF5400;
+}
+
+.container {
+  margin: auto;
+  max-width: 1250px;
+}
+
+/* banner related styles */
+.banner {
+  background-image: linear-gradient(to top,rgba(19, 19, 24, 0), rgb(51, 51, 56)), url(../Images/Group\ 13\ \(1\)\ \(1\).png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 500px;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.banner-heading {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.banner-description {
+  color: #FFFFFF;
+}
+
+.search-section {
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 16px;
+  border-radius: 8px;
+  gap: 24px;
+}
+
+.search-section select, input {
+  background-color: #FFFFFF;
+  color: rgba(19, 19, 24, 0.5);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  padding: 16px;
 }

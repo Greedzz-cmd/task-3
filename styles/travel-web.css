@@ -234,8 +234,8 @@ img {
 }
 
 .card-container div img {
- height: 64px;
- width: 64px;
+  height: 64px;
+  width: 64px;
 }
 
 .card-container div h3 {
@@ -253,10 +253,71 @@ img {
 }
 
 .card-container div:nth-child(3),
-.card-container div:nth-child(5){
+.card-container div:nth-child(5) {
   grid-column: span 1;
 }
 .card-container div:nth-child(4) {
   grid-column: span 2;
 }
 
+/* discount-section related style */
+
+.discount-section {
+  flex-direction: column;
+  gap: 35px;
+  align-items: center;
+}
+
+.card-1 {
+  background-image: url(../Images/Group\ 39.png);
+  min-height: 500px;
+  max-width: 1170px;
+  background-position: center;
+  background-size: cover;
+}
+
+.card-2 {
+  background-image: url(../Images/Group\ 40.png);
+  min-height: 500px;
+  max-width: 1170px;
+  background-position: center;
+  background-size: cover;
+}
+
+.card-1 > div,
+.card-2 > div {
+  min-height: 370px;
+  background-color: rgba(255, 255, 255, 0.8);
+  flex-direction: column;
+  gap: 18px;
+  padding: 60px;
+  border-radius: 20px;
+}
+
+.card-1 > div {
+  margin: 56px 56px 56px 500px;
+}
+
+.card-2 > div {
+  margin: 56px 500px 56px 56px;
+}
+.icons {
+  gap: 20px;
+}
+.icons i {
+  color: #ff5400;
+}
+
+.icons p {
+  color: #424247;
+}
+
+.card-1 > div h3, .card-2 > div h3 {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.price {
+  color: #ff5400;
+  font-weight: 800;
+}

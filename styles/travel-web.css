@@ -321,3 +321,79 @@ img {
   color: #ff5400;
   font-weight: 800;
 }
+
+
+/* perfect place related styles */
+
+.perfect-place-section {
+  gap: 24px;
+  padding: 100px 0;
+}
+.perfect-place-section > div {
+  flex-direction: column;
+  gap: 24px;
+  justify-content: center;
+}
+
+.perfect-place-section > div > ul {
+  font-weight: 700;
+  margin-left: 15px;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* newsletter section */
+
+.newsletter {
+  gap: 65px;
+  justify-content: center;
+}
+
+.newsletter > form {
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  border: 1px solid #ff5400;
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.newsletter > form > legend {
+  font-weight: 800;
+  font-size: 24px;
+}
+
+.newsletter > form > div {
+  flex-direction: column;
+  gap: 16px;
+}
+
+.newsletter > form > div > input {
+  border: none;
+  background-color: rgba(19, 19, 24, 0.05);
+  color: rgba(19, 19, 24, 0.3);
+  padding: 16px 250px 16px 16px;
+  border-radius: 8px;
+}
+
+.newsletter > div {
+  position: relative;
+}
+
+.newsletter > div > div {
+  background-color: #ff5400;
+  color: #ffffff;;
+  width: fit-content;
+  text-align: center;
+  padding: 30px 56px;
+  border-radius: 12px;
+  position: absolute;
+  right: 1%;
+  bottom: 15%;
+  transform: rotate(-20deg);
+}
+
+.newsletter > div > div > h3 {
+  font-weight: 800;
+  font-size: 32px;
+}

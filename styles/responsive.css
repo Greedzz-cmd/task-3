@@ -1,0 +1,63 @@
+@media screen and (max-width: 576px) {
+    .container {
+    max-width: 92%;
+    margin: auto;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .navlinks {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        z-index: 9999;
+        background-color: #FFFFFF;
+        top: 0;
+        right: 0;
+        transform: translate(2%, 10%);
+    }
+
+    #toggle:checked~ .navlinks {
+        display: flex;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .tour {
+        flex-direction: column;
+    }
+
+    .img-container {
+        grid-template-columns: 1fr;
+    }
+    .img-container div {
+        grid-column: span 6 !important; 
+    }
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .empty {
+        display: none;
+    }
+
+    .card-1 > div {
+        margin: 187px 16px 16px;;
+    }
+
+    .card-2 > div {
+        margin: 187px 16px 16px;
+    }
+
+    .perfect-place-section {
+        flex-direction: column;
+    }
+
+    .newsletter {
+        flex-direction: column;
+    }
+}

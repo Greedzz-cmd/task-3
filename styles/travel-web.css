@@ -92,6 +92,13 @@ img {
   margin: auto;
   max-width: 1250px;
 }
+.hamburger {
+  display: none;
+}
+
+#toggle {
+  display: none;
+}
 
 /* banner related styles */
 .banner {
@@ -345,8 +352,7 @@ img {
 /* newsletter section */
 
 .newsletter {
-  gap: 65px;
-  justify-content: center;
+  justify-content: space-between;
 }
 
 .newsletter > form {
